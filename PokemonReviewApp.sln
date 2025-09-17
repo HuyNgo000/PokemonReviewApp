@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonReviewApp", "PokemonReviewApp\PokemonReviewApp.csproj", "{02B35451-A0AF-49A4-B8F1-3D3FF805590F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02B35451-A0AF-49A4-B8F1-3D3FF805590F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02B35451-A0AF-49A4-B8F1-3D3FF805590F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02B35451-A0AF-49A4-B8F1-3D3FF805590F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02B35451-A0AF-49A4-B8F1-3D3FF805590F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3F3A29C-5792-432D-B204-F8F045E4BE8A}
+	EndGlobalSection
+EndGlobal
